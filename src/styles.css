@@ -1340,164 +1340,8 @@ address {
   margin-top: 0;
 }
 
-/* ---------- Donation tiers ---------- */
-.tiers {
-  display: grid;
-  gap: var(--s-6);
-}
-
-.tier-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: var(--s-3);
-  border: 0;
-  padding: 0;
-  margin: 0;
-}
-
-.tier {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 2px;
-  min-height: 84px;
-  padding: var(--s-4);
-  background: var(--c-surface);
-  border: 1.5px solid var(--c-line-strong);
-  border-radius: var(--r-md);
-  cursor: pointer;
-  transition: all var(--t) var(--ease);
-}
-
-.tier:hover {
-  transform: translateY(-2px);
-  border-color: var(--c-primary);
-  box-shadow: var(--shadow-sm);
-}
-
-.tier.is-active {
-  background: var(--c-primary);
-  border-color: var(--c-primary);
-  color: #fff;
-  box-shadow: var(--shadow-md);
-}
-
-.tier.is-active::after {
-  content: "";
-  position: absolute;
-  left: var(--s-4);
-  right: var(--s-4);
-  bottom: 10px;
-  height: 2px;
-  background: var(--c-accent);
-}
-
-.tier input {
-  position: absolute;
-  opacity: 0;
-  width: 1px;
-  height: 1px;
-}
-
-.tier:focus-within {
-  outline: 2px solid var(--c-accent);
-  outline-offset: 3px;
-}
-
-.tier-amount {
-  font-family: var(--font-display);
-  font-size: 1.6rem;
-  font-weight: 600;
-  line-height: 1;
-}
-
-.tier-label {
-  font-size: var(--fs-xs);
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  opacity: 0.85;
-}
-
-.tier-custom {
-  grid-column: 1 / -1;
-  display: block;
-  padding: 0;
-  border: 0;
-  background: transparent;
-  cursor: default;
-}
-
-.tier-custom:hover {
-  transform: none;
-  box-shadow: none;
-}
-
-.tier-custom.is-active {
-  background: transparent;
-  box-shadow: none;
-}
-
-.tier-custom.is-active::after {
-  display: none;
-}
-
-.tier-custom .field {
-  margin: 0;
-}
-
-.tier-custom.is-active .field input {
-  border-color: var(--c-primary);
-}
-
-.tier-controls {
-  display: grid;
-  gap: var(--s-2);
-}
-
-.tier-controls .field {
-  margin-bottom: 0;
-}
-
-.tier-summary {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--s-5);
-  padding: var(--s-5);
-  background: var(--c-surface);
-  border: 1px solid var(--c-line);
-  border-left: 3px solid var(--c-accent);
-  border-radius: var(--r-md);
-  align-items: center;
-}
-
-.tier-summary-label {
-  display: block;
-  font-size: var(--fs-xs);
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--c-muted);
-  margin-bottom: var(--s-1);
-}
-
-.tier-summary-value {
-  display: block;
-  font-family: var(--font-display);
-  font-size: 1.75rem;
-  font-weight: 600;
-  color: var(--c-primary);
-  line-height: 1.1;
-}
-
-.tier-summary-small {
-  font-family: var(--font-body);
-  font-size: var(--fs-md);
-  font-weight: 600;
-}
-
-.tier-summary-action {
+/* ---------- Give ---------- */
+.give {
   display: grid;
   gap: var(--s-2);
   justify-items: start;
@@ -2312,7 +2156,6 @@ address {
   .episode,
   .episode-art img,
   .gallery img,
-  .tier,
   .chip,
   .faq-mark::before,
   .faq-mark::after,
@@ -2337,10 +2180,6 @@ address {
 @media (min-width: 600px) {
   .form-row {
     grid-template-columns: 1fr 1fr;
-  }
-
-  .tier-grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 
   .work-grid,
@@ -2404,15 +2243,6 @@ address {
 
   .facts-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
-  .tier-summary {
-    grid-template-columns: 1fr 1.4fr auto;
-  }
-
-  .tier-summary-action {
-    justify-items: end;
-    text-align: right;
   }
 
   .footer-grid {
@@ -2497,13 +2327,5 @@ address {
   .contact-grid {
     grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
     gap: var(--s-8);
-  }
-
-  .tier-grid {
-    grid-template-columns: repeat(7, minmax(0, 1fr));
-  }
-
-  .tier-custom {
-    grid-column: 1 / -1;
   }
 }

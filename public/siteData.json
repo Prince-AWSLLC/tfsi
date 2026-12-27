@@ -1613,29 +1613,12 @@
       "image": "/images/judean-hills.jpg",
       "imageAlt": "A road winding through the Judean hills toward a small community"
     },
-    "tiers": {
-      "title": "Choose an amount",
-      "lead": "Select a level or enter your own. The button opens TFSI’s existing PayPal donation page with that amount filled in.",
-      "amounts": [
-        { "amount": 18, "label": "Chai" },
-        { "amount": 25, "label": "" },
-        { "amount": 50, "label": "" },
-        { "amount": 100, "label": "" },
-        { "amount": 250, "label": "" },
-        { "amount": 500, "label": "" },
-        { "amount": 1000, "label": "" }
-      ],
-      "designations": [
-        "Where it is needed most",
-        "Security and tactical supplies",
-        "Holocaust survivors",
-        "Soldiers and families",
-        "Hosting and education",
-        "Judea and Samaria Experience"
-      ],
+    "give": {
+      "title": "Give through PayPal",
+      "lead": "The button opens TFSI’s PayPal donation page. Enter your amount there.",
       "designationNote": "To designate a gift, add the designation in the PayPal note or write info@texansforasafeisrael.com after you give.",
       "monthlyNote": "Monthly giving can be selected on the PayPal page.",
-      "button": "Continue to PayPal"
+      "button": "Donate"
     },
     "stories": {
       "kicker": "Where gifts go",
@@ -1708,7 +1691,7 @@
         },
         {
           "q": "Can I give monthly?",
-          "a": "Yes. Choose an amount here, then select monthly giving on the PayPal page."
+          "a": "Yes. Enter your amount on the PayPal page and select monthly giving there."
         },
         {
           "q": "Can I designate a gift to a specific need?",
@@ -1770,7 +1753,7 @@
           "detail": "$25 per person donation to TFSI. Tables of six for $150. Call or text Carol Ernst at 817-219-5982 to register; the location is provided on registration.",
           "image": "/images/event-weatherford.jpg",
           "imageAlt": "Event flyer for the Weatherford, Texas gathering",
-          "cta": { "label": "Give the $25 donation", "href": "https://www.paypal.com/donate/?hosted_button_id=5BDT84LVK8A8U&amount=25" }
+          "cta": { "label": "Donate on PayPal", "href": "https://www.paypal.com/donate/?hosted_button_id=5BDT84LVK8A8U" }
         },
         {
           "date": "February 15 · listed event",

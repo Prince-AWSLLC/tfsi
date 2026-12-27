@@ -1,5 +1,4 @@
 import { T } from "../components/Bind";
-import DonationTiers from "../components/DonationTiers";
 import Faq from "../components/Faq";
 import Hero from "../components/Hero";
 import SectionHead from "../components/SectionHead";
@@ -8,22 +7,29 @@ import { useSite } from "../data/siteData";
 export default function Donate() {
   const { get } = useSite();
   const stories = get("donate.stories.items") ?? [];
+  const paypal = get("org.paypal");
 
   return (
     <>
       <Hero path="donate.hero" compact>
         <a className="btn btn-accent btn-lg" href="#give">
-          Choose an amount
+          Donate
         </a>
       </Hero>
 
       <section className="section" id="give">
         <div className="wrap narrow-wide" data-reveal>
           <header className="section-head">
-            <T path="donate.tiers.title" as="h2" />
-            <T path="donate.tiers.lead" as="p" className="lead" />
+            <T path="donate.give.title" as="h2" />
+            <T path="donate.give.lead" as="p" className="lead" />
           </header>
-          <DonationTiers />
+          <div className="give">
+            <a className="btn btn-accent btn-lg" href={paypal} target="_blank" rel="noreferrer">
+              <T path="donate.give.button" />
+            </a>
+            <T path="donate.give.monthlyNote" as="p" className="form-note" />
+            <T path="donate.give.designationNote" as="p" className="form-note" />
+          </div>
         </div>
       </section>
 
