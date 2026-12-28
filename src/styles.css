@@ -1347,6 +1347,27 @@ address {
   justify-items: start;
 }
 
+.give-amounts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-3);
+  width: 100%;
+  max-width: 560px;
+  margin: 0 0 var(--s-2);
+  padding: 0;
+  list-style: none;
+}
+
+.give-amounts .btn {
+  width: 100%;
+}
+
+@media (min-width: 600px) {
+  .give-amounts {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* ---------- Stories ---------- */
 .story-grid {
   display: grid;

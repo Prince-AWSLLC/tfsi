@@ -7,7 +7,8 @@ import { useSite } from "../data/siteData";
 export default function Donate() {
   const { get } = useSite();
   const stories = get("donate.stories.items") ?? [];
-  const paypal = get("org.paypal");
+  const paypal = get("donate.give.paypal");
+  const amounts = get("donate.give.amounts") ?? [];
 
   return (
     <>
@@ -24,9 +25,20 @@ export default function Donate() {
             <T path="donate.give.lead" as="p" className="lead" />
           </header>
           <div className="give">
-            <a className="btn btn-accent btn-lg" href={paypal} target="_blank" rel="noreferrer">
-              <T path="donate.give.button" />
-            </a>
+            <ul className="give-amounts" data-json="donate.give.amounts">
+              {amounts.map((amount) => (
+                <li key={amount}>
+                  <a className="btn btn-primary btn-lg" href={`${paypal}&amount=${amount}`} target="_blank" rel="noreferrer">
+                    {`$${amount.toLocaleString("en-US")}`}
+                  </a>
+                </li>
+              ))}
+              <li>
+                <a className="btn btn-accent btn-lg" href={paypal} target="_blank" rel="noreferrer">
+                  <T path="donate.give.otherLabel" />
+                </a>
+              </li>
+            </ul>
             <T path="donate.give.monthlyNote" as="p" className="form-note" />
             <T path="donate.give.designationNote" as="p" className="form-note" />
           </div>

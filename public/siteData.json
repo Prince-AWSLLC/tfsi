@@ -1615,10 +1615,12 @@
     },
     "give": {
       "title": "Donate",
-      "lead": "Enter your amount on the donation page.",
+      "lead": "Choose an amount. PayPal opens with it filled in as a general contribution, and you can change it there.",
       "designationNote": "To designate a gift, add the designation in the PayPal note or write info@texansforasafeisrael.com after you give.",
-      "monthlyNote": "Monthly giving can be selected on the PayPal page.",
-      "button": "Donate"
+      "monthlyNote": "To give monthly, check “Make this a monthly donation” on the PayPal page.",
+      "paypal": "https://www.paypal.com/donate/?business=9THJ247V8RT5J&currency_code=USD&item_name=General%20Contribution&no_recurring=0",
+      "amounts": [25, 50, 100, 500, 1000],
+      "otherLabel": "Other amount"
     },
     "stories": {
       "kicker": "Where gifts go",
