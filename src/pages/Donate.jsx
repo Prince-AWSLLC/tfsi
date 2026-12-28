@@ -26,15 +26,15 @@ export default function Donate() {
           </header>
           <div className="give">
             <ul className="give-amounts" data-json="donate.give.amounts">
-              {amounts.map((amount) => (
-                <li key={amount}>
-                  <a className="btn btn-primary btn-lg" href={`${paypal}&amount=${amount}`} target="_blank" rel="noreferrer">
+              {amounts.map((amount, index) => (
+                <li key={amount} data-reveal style={{ "--i": index + 1 }}>
+                  <a className="give-amount" href={`${paypal}&amount=${amount}`} target="_blank" rel="noreferrer">
                     {`$${amount.toLocaleString("en-US")}`}
                   </a>
                 </li>
               ))}
-              <li>
-                <a className="btn btn-accent btn-lg" href={paypal} target="_blank" rel="noreferrer">
+              <li data-reveal style={{ "--i": amounts.length + 1 }}>
+                <a className="give-amount give-amount-other" href={paypal} target="_blank" rel="noreferrer">
                   <T path="donate.give.otherLabel" />
                 </a>
               </li>
