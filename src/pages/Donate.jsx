@@ -39,6 +39,7 @@ export default function Donate() {
                 </a>
               </li>
             </ul>
+            <T path="donate.give.cardNote" as="p" className="form-note" />
             <T path="donate.give.monthlyNote" as="p" className="form-note" />
             <T path="donate.give.designationNote" as="p" className="form-note" />
           </div>
