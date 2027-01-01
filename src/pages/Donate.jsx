@@ -9,6 +9,7 @@ export default function Donate() {
   const stories = get("donate.stories.items") ?? [];
   const paypal = get("donate.give.paypal");
   const amounts = get("donate.give.amounts") ?? [];
+  const otherHref = get("donate.give.otherHref");
 
   return (
     <>
@@ -26,23 +27,25 @@ export default function Donate() {
           </header>
           <div className="give">
             <ul className="give-amounts" data-json="donate.give.amounts">
-              {amounts.map((amount, index) => (
+              {amounts.map(({ amount, href }, index) => (
                 <li key={amount} data-reveal style={{ "--i": index + 1 }}>
-                  <a className="give-amount" href={`${paypal}&amount=${amount}`} target="_blank" rel="noreferrer">
+                  <a className="give-amount" href={href} target="_blank" rel="noreferrer">
                     {`$${amount.toLocaleString("en-US")}`}
                   </a>
                 </li>
               ))}
               <li data-reveal style={{ "--i": amounts.length + 1 }}>
-                <a className="give-amount give-amount-other" href={paypal} target="_blank" rel="noreferrer">
+                <a className="give-amount give-amount-other" href={otherHref} target="_blank" rel="noreferrer">
                   <T path="donate.give.otherLabel" />
                 </a>
               </li>
             </ul>
             <p className="form-note">
-              <T path="donate.give.cardNoteLead" as="strong" /> <T path="donate.give.cardNote" />
+              <T path="donate.give.paypalLead" as="strong" />{" "}
+              <a href={paypal} target="_blank" rel="noreferrer">
+                <T path="donate.give.paypalLabel" />
+              </a>
             </p>
-            <T path="donate.give.monthlyNote" as="p" className="form-note" />
             <T path="donate.give.designationNote" as="p" className="form-note" />
           </div>
         </div>

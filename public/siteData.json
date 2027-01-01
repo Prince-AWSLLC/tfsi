@@ -1615,14 +1615,20 @@
     },
     "give": {
       "title": "Donate",
-      "lead": "Choose an amount. PayPal opens with it filled in as a general contribution, and you can change it there.",
-      "designationNote": "To designate a gift, add the designation in the PayPal note or write info@texansforasafeisrael.com after you give.",
-      "cardNoteLead": "No PayPal account needed.",
-      "cardNote": "On the PayPal page, choose “Donate with Debit or Credit Card.”",
-      "monthlyNote": "To give monthly, check “Make this a monthly donation” on the PayPal page.",
+      "lead": "Choose an amount. A secure card checkout opens with it filled in as a general contribution, and you can change it there.",
+      "designationNote": "To designate a gift, write info@texansforasafeisrael.com after you give and say which need it should support.",
+      "paypalLead": "Prefer PayPal, or want to give monthly?",
+      "paypalLabel": "Give through PayPal",
       "paypal": "https://www.paypal.com/donate/?business=9THJ247V8RT5J&currency_code=USD&item_name=General%20Contribution&no_recurring=0",
-      "amounts": [25, 50, 100, 500, 1000],
-      "otherLabel": "Other amount"
+      "amounts": [
+        { "amount": 25, "href": "https://donate.stripe.com/6oU7sK0Pc2si4hY5575c400" },
+        { "amount": 50, "href": "https://donate.stripe.com/fZu28qcxU1oe29Q0OR5c401" },
+        { "amount": 100, "href": "https://donate.stripe.com/5kQ8wO69waYO9CieFH5c402" },
+        { "amount": 500, "href": "https://donate.stripe.com/3cIaEWfK6ff401I69b5c403" },
+        { "amount": 1000, "href": "https://donate.stripe.com/5kQdR855sff415M8hj5c404" }
+      ],
+      "otherLabel": "Other amount",
+      "otherHref": "https://donate.stripe.com/dRm5kCbtQ8QG15M8hj5c405"
     },
     "stories": {
       "kicker": "Where gifts go",
@@ -1853,7 +1859,7 @@
           "body": [
             "Personal information: When you opt in to our SMS campaign, we collect your phone number and any other information you provide, such as your name or email address.",
             "Usage data: We may collect information about how you interact with our messages, such as message opens, links clicked, and responses to messages.",
-            "Website: The contact form on this site opens an email in your own mail program. We receive only what you choose to send. Donations are processed by PayPal; TFSI does not receive or store your card or bank details. Our hosting provider may record standard request logs, such as IP address, browser type, and pages requested. The site loads fonts from Google Fonts, which receives your IP address as part of that request."
+            "Website: The contact form on this site opens an email in your own mail program. We receive only what you choose to send. Donations are processed by Stripe or PayPal; TFSI does not receive or store your card or bank details. Our hosting provider may record standard request logs, such as IP address, browser type, and pages requested. The site loads fonts from Google Fonts, which receives your IP address as part of that request."
           ]
         },
         {
@@ -1946,13 +1952,13 @@
         {
           "heading": "7. Donations",
           "body": [
-            "Donations made through this website are processed by PayPal and are subject to PayPal’s terms. Texans for a Safe Israel is a 501(c)(3) nonprofit, EIN 83-3309141. Contributions are tax-deductible in the United States to the extent allowed by law."
+            "Donations made through this website are processed by Stripe or PayPal and are subject to that processor’s terms. Texans for a Safe Israel is a 501(c)(3) nonprofit, EIN 83-3309141. Contributions are tax-deductible in the United States to the extent allowed by law."
           ]
         },
         {
           "heading": "8. Website content and links",
           "body": [
-            "Content on this website is provided for general information. Links to other websites, such as podcasts, partner organizations, and PayPal, are provided for convenience; TFSI is not responsible for the content or practices of those sites."
+            "Content on this website is provided for general information. Links to other websites, such as podcasts, partner organizations, Stripe, and PayPal, are provided for convenience; TFSI is not responsible for the content or practices of those sites."
           ]
         },
         {
